@@ -1,5 +1,7 @@
-1
-r307-update-1
-ArclightPlus-Baseline.exe
-0000000000000000000000000000000000000000000000000000000000000000
-Baseline: no update available.
+2
+r307-update-2
+ArclightPlus-Update2.exe
+1E3968A485D3D7F8BFD6EFC76479B590466EB06BF81A0EA281305F2D876F3241
+首次测试在线更新流程。
+保留 V4 图标、深浅主题同步和顶部标签文字重影修复。
+新版会安装到独立目录，不覆盖旧版；安装完成后请关闭旧版，再打开新版。
